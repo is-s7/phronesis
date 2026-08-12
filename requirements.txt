@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+httpx
+python-dotenv
+transformers
+accelerate
+torch
+scikit-learn
+pandas
+datasets

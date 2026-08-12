@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.venv_3.14/
+*.db
+app/model_weights/
+training/results/
+training/training/
+backendDev.py
+.idea/
+.claude/
